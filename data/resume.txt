@@ -1,0 +1,5 @@
+ Python, SQL, R, C#, HTML, CSS
+SQL Server (SSMS), MySQL,
+  Statistical Analysis,
+ Power BI, 
+
